@@ -10,7 +10,7 @@ There are several ways of editing your application.
 
 **Use Lovable**
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/f5a13080-c23a-4a7a-8955-cb981a69b7b3) and start prompting.
+Simply visit the [Lovable Project](https://podvilla-connect.lovable.app) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
