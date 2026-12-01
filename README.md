@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/f5a13080-c23a-4a7a-8955-cb981a69b7b3
+**URL**: https://podvilla-connect.lovable.app
 
 ## How can I edit this code?
 
